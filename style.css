@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 .hero p { margin: 0; max-width: 640px; color: #b4b4bc; font-size: 16px; }
 
 /* ---- sections ---- */
-main { padding: 8px 0 64px; }
+main.wrap { padding-top: 8px; padding-bottom: 72px; }
 .section { margin-top: 48px; }
 .section-head { margin-bottom: 20px; }
 .section-head h2 {
