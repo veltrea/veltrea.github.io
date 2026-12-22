@@ -195,3 +195,4 @@ footer {
 }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 footer a:hover { color: var(--fg); }
+footer .links { display: flex; gap: 20px; }
